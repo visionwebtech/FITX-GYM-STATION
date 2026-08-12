@@ -1,0 +1,160 @@
+```javascript
+window.SITE_CONFIG = {
+  business: {
+    name: "Fitx Gym Station",
+    tagline: "Train. Improve. Repeat.",
+    heroSubline: "Your fitness journey starts here in Kota.",
+    audience: "Gym / Fitness Centre",
+    description:
+      "Fitx Gym Station is a fitness destination located on Station Main Road in Kota, Rajasthan. Our goal is to provide a motivating environment where people can work consistently towards their fitness goals."
+  },
+
+  contact: {
+    phoneDisplay: "+91 90795 52912",
+    phoneTel: "+919079552912",
+    phoneWhatsApp: "919079552912",
+    whatsappEnabled: true
+  },
+
+  address: {
+    line1: "2nd Floor, Hari Om Banquet Hall",
+    line2: "Infront of Bhimganjmandi Police Station",
+    line3: "Station Main Road",
+    city: "Kota",
+    state: "Rajasthan",
+    pin: "324002",
+    country: "India",
+
+    singleLine:
+      "Fitx Gym Station, 2nd Floor, Hari Om Banquet Hall, Station Main Road, Kota, Rajasthan 324002",
+
+    mapsUrl:
+      "https://www.google.com/maps/place/Fitx+gym+station+%7C%7C+best+gym+in+Kota+%7C%7C+gym+in+station/"
+  },
+
+  hours: {
+    openTime: "6:00 AM",
+    closeTime: "10:00 PM",
+    days: "Monday – Sunday"
+  },
+
+  images: {
+
+    hero:
+      "https://files.yappe.in/place/full/fitx-gym-station-best-gym-in-kota-gym-in-station-3290315.webp",
+
+    about:
+      "https://files.yappe.in/place/full/fitx-gym-station-best-gym-in-kota-gym-in-station-3290315.webp",
+
+    gallery: [
+      {
+        src:
+          "https://files.yappe.in/place/full/fitx-gym-station-best-gym-in-kota-gym-in-station-3290315.webp",
+        alt: "Fitx Gym Station Kota"
+      },
+
+      {
+        src: "images/hero.jpg",
+        alt: "Fitness training atmosphere"
+      },
+
+      {
+        src: "images/about.jpg",
+        alt: "Gym training area"
+      },
+
+      {
+        src: "images/gallery-1.jpg",
+        alt: "Gym workout area"
+      },
+
+      {
+        src: "images/gallery-2.jpg",
+        alt: "Gym equipment"
+      },
+
+      {
+        src: "images/gallery-3.jpg",
+        alt: "Strength training area"
+      }
+    ]
+  },
+
+  reviews: {
+    googleProfileUrl:
+      "https://www.google.com/maps/place/Fitx+gym+station+%7C%7C+best+gym+in+Kota+%7C%7C+gym+in+station/",
+
+    items: []
+  },
+
+  social: {
+    facebook: null,
+    instagram: null,
+    youtube: null,
+    twitter: null
+  },
+
+  seo: {
+    title:
+      "Fitx Gym Station | Gym in Station Road, Kota | Open 6 AM – 10 PM",
+
+    description:
+      "Visit Fitx Gym Station on Station Main Road, Kota. Open 6 AM – 10 PM. Call +91 90795 52912 for membership enquiries and directions.",
+
+    keywords:
+      "gym in kota, gym in station road kota, gym near Bhimganjmandi Police Station, fitness centre in kota, fitx gym station kota, best gym in kota, gym kota rajasthan",
+
+    ogImage:
+      "https://files.yappe.in/place/full/fitx-gym-station-best-gym-in-kota-gym-in-station-3290315.webp",
+
+    canonical: "./"
+  }
+};
+
+
+/* =========================================
+   IMAGE FIX
+   ========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const realFitxPhoto =
+    "https://files.yappe.in/place/full/fitx-gym-station-best-gym-in-kota-gym-in-station-3290315.webp";
+
+
+  /* About image */
+
+  document
+    .querySelectorAll('img[src="images/real-fitx-photo.jpg"]')
+    .forEach(function (img) {
+
+      img.src = realFitxPhoto;
+
+    });
+
+
+  /* Aesthetic gym image */
+
+  document
+    .querySelectorAll('img[src="images/aesthetic-gym.jpg"]')
+    .forEach(function (img) {
+
+      img.src = "images/hero.jpg";
+
+    });
+
+
+  /* Google Maps listing preview */
+
+  document
+    .querySelectorAll('img[src="images/maps-listing-preview.png"]')
+    .forEach(function (img) {
+
+      img.src = realFitxPhoto;
+
+      img.alt = "Fitx Gym Station Kota";
+
+    });
+
+});
+```
